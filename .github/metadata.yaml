@@ -1,0 +1,10 @@
+description: "A thrown body under constant acceleration and linear drag for Swift, in closed form: where it is at any instant, when it turns, and when it comes down to a position."
+topics:
+  - primitives
+  - ballistics
+  - animation
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
