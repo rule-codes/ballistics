@@ -1,6 +1,6 @@
 # ballistics
 
-Use this package when a thrown body should fly, slow and fall, and you need where it is at an instant without simulating the instants before it. Start from `Ballistics.Trajectory<Scalar>`, the motion along one axis made from the velocity it is thrown with, a constant acceleration and a linear drag, and ask for `position(at:)`, `velocity(at:)`, its `apex` and, with `landing(at:)`, the time it reaches a position on the way down. Each answer is a formula in the time, so frames can be computed alone, out of order and in parallel, and always agree. The scalar supplies `exp`, `expm1` and `log1p` through `Exponential.Protocol`; this package conforms no type. For a body on a spring, use swift-spring.
+Use this package when a thrown body should fly, slow and fall, and you need where it is at an instant without simulating the instants before it. Start from `Ballistics.Trajectory<Scalar>`, the motion along one axis made from the velocity it is thrown with, a constant acceleration and a linear drag, and ask for `position(at:)`, `velocity(at:)`, its `apex` and, with `landing(at:)`, the time it reaches a position on the way down. Each answer is a formula in the time, so frames can be computed alone, out of order and in parallel, and always agree. The scalar supplies `exp`, `expm1` and `log1p` through `Exponential.Protocol`; this package conforms no type. For a body on a spring, use spring.
 
 ## Laws
 
