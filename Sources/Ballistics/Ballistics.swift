@@ -1,1 +1,1 @@
-@frozen public enum Ballistics {}
+public enum Ballistics {}
