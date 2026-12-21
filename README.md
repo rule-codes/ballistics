@@ -4,6 +4,13 @@ Use this package when a thrown body should fly, slow and fall, and you need wher
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/ballistics", branch: "main")`
+- `.product(name: "Ballistics", package: "ballistics")`
+
 ## Products
 
 - `Ballistics` (library)
